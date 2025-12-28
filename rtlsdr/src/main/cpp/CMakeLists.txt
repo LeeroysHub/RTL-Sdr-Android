@@ -9,6 +9,7 @@ FILE ( GLOB_RECURSE SOURCES_LIB "src/*.c" )
 SET ( CMAKE_C_FLAGS         "-Wall" )
 SET ( CMAKE_C_FLAGS_DEBUG   "-g -DDEBUG")
 SET ( CMAKE_C_FLAGS_RELEASE "-O1 -DNDEBUG" ) # Keep optimization low to reduce random libusb crashes
+SET (CMAKE_SHARED_LINKER_FLAGS "${CMAKE_SHARED_LINKER_FLAGS} -Wl,-z,max-page-size=16384")
 
 FIND_LIBRARY( LOG_LIB log )
 
