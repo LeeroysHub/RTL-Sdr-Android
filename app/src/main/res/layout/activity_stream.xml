@@ -62,7 +62,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginStart="15dip"
                 android:layout_marginEnd="15dip"
-                android:text="RTL Driver: Advanced Settings"
+                android:text="RTL Driver: Advanced Mode"
                 android:textAppearance="@style/TextAppearance.AppCompat.Medium"
                 android:textStyle="bold" />
 
