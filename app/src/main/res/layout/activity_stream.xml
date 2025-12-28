@@ -14,13 +14,15 @@
                 android:id="@+id/warntext"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:paddingTop="45dip"
                 android:text="@string/warn_txt" />
 
             <Button
                 android:id="@+id/enable_gui"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/enable_gui" />
+                android:text="@string/enable_gui"
+                android:textAllCaps="false"/>
             
     </LinearLayout>
 
@@ -37,7 +39,8 @@
             android:layout_alignParentLeft="true"
             android:layout_alignParentRight="true"
             android:layout_alignParentTop="true"
-            android:orientation="vertical" >
+            android:orientation="vertical"
+            android:paddingTop="45dip">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -71,7 +74,9 @@
                     android:layout_height="wrap_content"
                     android:layout_alignParentRight="true"
                     android:layout_alignParentTop="true"
-                    android:text="@string/license" />
+                    android:text="@string/license"
+                    android:visibility="gone"
+                    android:textAllCaps="false"/>
 
                 <Button
                     android:id="@+id/help"
@@ -79,7 +84,8 @@
                     android:layout_height="wrap_content"
                     android:layout_toLeftOf="@+id/license"
                     android:layout_alignParentTop="true"
-                    android:text="@string/help" />
+                    android:text="@string/help"
+                    android:textAllCaps="false"/>
 
                 <ToggleButton
                     android:id="@+id/onoff"
@@ -88,7 +94,8 @@
                     android:layout_alignParentLeft="true"
                     android:layout_alignParentTop="true"
                     android:textOff="@string/stream"
-                    android:textOn="@string/kill" />
+                    android:textOn="@string/kill"
+                    android:textAllCaps="false"/>
             </RelativeLayout>
         </LinearLayout>
 
@@ -100,13 +107,13 @@
             android:layout_alignParentLeft="true"
             android:layout_alignParentRight="true"
             android:layout_below="@+id/guielements"
-            android:background="#3e3b5a" >
+            android:background="#303030" >
 
             <TextView
                 android:id="@+id/terminal"
                 android:layout_width="fill_parent"
                 android:layout_height="wrap_content"
-                android:background="#3e3b5a"
+                android:background="#303030"
                 android:ems="10"
                 android:gravity="center_vertical|top"
                 android:textColor="#ffffff" />
@@ -126,7 +133,8 @@
                 android:layout_height="wrap_content"
                 android:layout_alignParentLeft="true"
                 android:layout_alignParentTop="true"
-                android:text="@string/copy" />
+                android:text="@string/copy"
+                android:textAllCaps="false"/>
 
             <Button
                 android:id="@+id/clearbutton"
@@ -134,7 +142,8 @@
                 android:layout_height="wrap_content"
                 android:layout_alignParentRight="true"
                 android:layout_alignParentTop="true"
-                android:text="@string/clear" />
+                android:text="@string/clear"
+                android:textAllCaps="false"/>
         </RelativeLayout>
     </RelativeLayout>
 

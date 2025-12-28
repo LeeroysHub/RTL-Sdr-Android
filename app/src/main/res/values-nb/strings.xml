@@ -1,13 +1,13 @@
 
 <resources>
 
-    <string name="app_name">Rtl-sdr driver</string>
-    <string name="sdr_tcp_exec">sdr_tcp</string>
+    <string name="app_name">Radio Driver</string>
+    <string name="sdr_tcp_exec">Arguments</string>
 	<string name="help">Hjelp</string>
 	<string name="stream">Begynn strømmen</string>
 	<string name="kill">Full stopp</string>
 	<string name="args_hint">sdr_tcp-ledetekstargumenter</string>
-	<string name="default_args">-a 0.0.0.0 -p 14423 -f 91800000 -s 1024000</string>
+	<string name="default_args">-a 0.0.0.0 -p 14423 -f 433920000 -s 1024000</string>
 	<string name="copy">Kopier</string>
 	<string name="copied_to_clip">Utdataen ble kopiert til utklippstavlen</string>
 	<string name="clear">Tøm</string>
